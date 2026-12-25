@@ -4,23 +4,47 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f7f8f4" />
-    <meta name="description" content="Задириева Вероника создаёт сайты и веб-приложения для решения бизнес-задач. React, Next.js, Node.js. Понятная смета и сроки." />
+    <meta
+      name="description"
+      content="Задириева Вероника создаёт сайты и веб-приложения для решения бизнес-задач. React, Next.js, Node.js. Понятная смета и сроки."
+    />
     <title>Задириева Вероника — сайты и веб-приложения</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="carousel/carousel.css" />
     <script src="app.js" defer></script>
+    <script src="carousel/carousel.js" defer></script>
   </head>
   <body>
     <header class="site-header">
       <div class="container header-inner">
-        <a class="brand" href="#top" aria-label="Задириева Вероника — на главную"><span class="brand-mark">//</span><span>Задириева Вероника</span></a>
-        <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню"><span></span><span></span></button>
+        <a
+          class="brand"
+          href="#top"
+          aria-label="Задириева Вероника — на главную"
+          ><span class="brand-mark">//</span><span>Задириева Вероника</span></a
+        >
+        <button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          aria-label="Открыть меню"
+        >
+          <span></span><span></span>
+        </button>
         <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
-          <a href="#services">Услуги</a><a href="#cases">Работы</a><a href="#process">Этапы</a><a href="#about">Обо мне</a><a href="#faq">Вопросы</a>
+          <a href="#services">Услуги</a><a href="#cases">Работы</a
+          ><a href="#process">Этапы</a><a href="#about">Обо мне</a
+          ><a href="#faq">Вопросы</a>
         </nav>
-        <a class="button button-small" href="#contact">Обсудить проект <span aria-hidden="true">↗</span></a>
+        <a class="button button-small" href="#contact"
+          >Обсудить проект <span aria-hidden="true">↗</span></a
+        >
       </div>
     </header>
 
@@ -29,68 +53,585 @@
         <div class="container hero-grid">
           <div class="hero-copy">
             <p class="availability"><span></span> Беру новые проекты</p>
-            <h1>Создаю сайты и веб-приложения, которые решают задачи бизнеса</h1>
-            <p class="hero-lede">React, Next.js, Node.js. От первой версии до запуска.<br />Фиксированная смета и понятные сроки.</p>
-            <div class="hero-actions"><a class="button" href="#contact">Обсудить проект <span>↗</span></a><a class="text-link" href="#cases">Смотреть работы <span>↘</span></a></div>
-            <p class="trust-line"><span class="check">✓</span> Вы работаете напрямую со мной — от первого звонка до запуска.</p>
-          </div>
-          <div class="hero-art" aria-label="Тёмный редактор кода и схема успешно собранного проекта" role="img">
-            <div class="art-top mono"><span>СХЕМА 01&nbsp; / &nbsp;СРЕДА РАЗРАБОТКИ</span><span class="lime-text">01 / В РАБОТЕ</span></div>
-            <div class="wireframe" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
-            <div class="code-window">
-              <div class="code-title mono"><span class="traffic"><i></i><i></i><i></i></span> проект.ts</div>
-              <div class="code-lines mono"><p><small>01</small> <span class="syntax">const</span> project = {</p><p><small>02</small> &nbsp; brief: <em>"business first"</em>,</p><p><small>03</small> &nbsp; stack: [<em>"Next.js"</em>, <em>"Node.js"</em>],</p><p><small>04</small> &nbsp; status: <em>"ready to ship"</em></p><p><small>05</small> };</p><p><small>06</small> <span class="syntax">await</span> deploy(project);</p></div>
+            <h1>
+              Создаю сайты и веб-приложения, которые решают задачи бизнеса
+            </h1>
+            <p class="hero-lede">
+              React, Next.js, Python, FastAPI. От первой версии до запуска.<br />Фиксированная
+              смета и понятные сроки.
+            </p>
+            <div class="hero-actions">
+              <a class="button" href="#contact"
+                >Обсудить проект <span>↗</span></a
+              ><a class="text-link" href="#cases"
+                >Смотреть работы <span>↘</span></a
+              >
             </div>
-            <div class="build-card"><span class="mono">✓&nbsp; СБОРКА УСПЕШНА</span><strong>Готов к запуску</strong></div>
+            <p class="trust-line">
+              <span class="check">✓</span> Вы работаете напрямую со мной — от
+              первого звонка до запуска.
+            </p>
+          </div>
+          <div
+            class="hero-art"
+            aria-label="Тёмный редактор кода и схема успешно собранного проекта"
+            role="img"
+          >
+            <div class="art-top mono">
+              <span>СХЕМА 01&nbsp; / &nbsp;СРЕДА РАЗРАБОТКИ</span
+              ><span class="lime-text">01 / В РАБОТЕ</span>
+            </div>
+            <div class="wireframe" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><b></b>
+            </div>
+            <div class="code-window">
+              <div class="code-title mono">
+                <span class="traffic"><i></i><i></i><i></i></span> проект.ts
+              </div>
+              <div class="code-lines mono">
+                <p>
+                  <small>01</small> <span class="syntax">const</span> project =
+                  {
+                </p>
+                <p>
+                  <small>02</small> &nbsp; brief: <em>"business first"</em>,
+                </p>
+                <p>
+                  <small>03</small> &nbsp; stack: [<em>"Next.js"</em>,
+                  <em>"FastAPI"</em>],
+                </p>
+                <p><small>04</small> &nbsp; status: <em>"ready to ship"</em></p>
+                <p><small>05</small> };</p>
+                <p>
+                  <small>06</small>
+                  <span class="syntax">await</span> deploy(project);
+                </p>
+              </div>
+            </div>
+            <div class="build-card">
+              <span class="mono">✓&nbsp; СБОРКА УСПЕШНА</span
+              ><strong>Готов к запуску</strong>
+            </div>
             <div class="art-bottom mono">РЕЗУЛЬТАТ / ПРОДАКШЕН</div>
           </div>
         </div>
       </section>
 
-      <section class="proof-strip" aria-label="Опыт и гарантии"><div class="container proof-grid">
-        <div><strong>Прямой контакт</strong><span>работаю с вами напрямую</span></div><div><strong>Понятная смета</strong><span>согласуем до начала</span></div><div><strong>Ясные этапы</strong><span>видимый прогресс работы</span></div><div><strong>Договор и NDA</strong><span>условия фиксируем заранее</span></div>
-      </div></section>
-
-      <section class="section-pad" id="services"><div class="container">
-        <div class="section-heading"><div><p class="eyebrow">01&nbsp; / &nbsp;УСЛУГИ</p><h2>Что я могу для вас создать</h2></div><p class="section-intro">Подберу решение под вашу задачу.</p></div>
-        <div class="service-grid">
-          <article class="service-card"><span class="service-icon">↗</span><p class="eyebrow">01 / ВЕБ-САЙТЫ</p><h3>Сайты</h3><p>Превращу сложное предложение в понятную страницу, которая вызывает доверие и приводит клиентов.</p><div class="service-foot"><span>Страницы для роста заявок</span><span>2–4 недели</span></div></article>
-          <article class="service-card"><span class="service-icon">⌘</span><p class="eyebrow">02 / ПЛАТФОРМЫ</p><h3>Веб-приложения</h3><p>Заменю разрозненные инструменты и ручную работу удобным продуктом для вашей команды.</p><div class="service-foot"><span>Кабинеты и панели</span><span>3–6 недель</span></div></article>
-          <article class="service-card"><span class="service-icon">◫</span><p class="eyebrow">03 / ПЕРВАЯ ВЕРСИЯ</p><h3>MVP продукта</h3><p>Помогу проверить идею на реальных пользователях с помощью первой рабочей версии.</p><div class="service-foot"><span>От задачи до запуска</span><span>3–8 недель</span></div></article>
-          <article class="service-card"><span class="service-icon">⌁</span><p class="eyebrow">04 / ИНТЕГРАЦИИ</p><h3>Интеграции</h3><p>Подключу сервисы, которыми вы пользуетесь, и настрою обмен важными данными.</p><div class="service-foot"><span>API и автоматизация</span><span>1–3 недели</span></div></article>
+      <section class="proof-strip" aria-label="Опыт и гарантии">
+        <div class="container proof-grid">
+          <div>
+            <strong>Прямое общение</strong
+            ><span>вы работаете со мной напрямую, без посредников</span>
+          </div>
+          <div>
+            <strong>Прозрачная смета</strong
+            ><span>стоимость и объём работ согласуем до начала</span>
+          </div>
+          <div>
+            <strong>Понятные этапы</strong
+            ><span>на каждом этапе видно, что уже сделано</span>
+          </div>
+          <div>
+            <strong>Договор и NDA</strong
+            ><span>все условия и конфиденциальность фиксируем заранее</span>
+          </div>
         </div>
-      </div></section>
+      </section>
 
-      <section class="section-pad cases-section" id="cases"><div class="container">
-        <div class="section-heading"><div><p class="eyebrow">02&nbsp; / &nbsp;КОНЦЕПТЫ ИНТЕРФЕЙСОВ</p><h2>Примеры задач и решений</h2><p class="section-intro">Демонстрационные макеты. Это не реальные кейсы или результаты клиентов.</p></div><span class="eyebrow cases-note">ДЕМО-МАКЕТЫ&nbsp; / &nbsp;01–03</span></div>
-        <div class="case-grid">
-          <article class="case-card"><div class="case-visual grid-surface"><div class="mock-window"><div class="mock-bar"><span class="traffic"><i></i><i></i><i></i></span><span class="mono">ОПЕРАЦИИ / ОБЗОР</span></div><div class="mock-body"><strong>96</strong><small>Открытых задач</small><div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></div><div class="case-content"><div class="case-type mono">КОНЦЕПТ / 01</div><h3>Панель задач</h3><p>Демо-сценарий: собрать задачи и передачи команды в одном интерфейсе.</p><div class="tag-row"><span>Next.js</span><span>PostgreSQL</span></div><strong class="result">↗&nbsp; Концепт интерфейса</strong><a class="case-link" href="#contact">Обсудить похожую задачу <span>↗</span></a></div></article>
-          <article class="case-card"><div class="case-visual grid-surface"><div class="product-mock"><div class="mock-bar"><span class="traffic"><i></i><i></i><i></i></span><span class="mono">FIELDWORK / МАГАЗИН</span></div><div class="product-body"><div><strong>Trail kit</strong><p>Снаряжение на каждый день</p><span class="pill">В КОРЗИНУ</span></div><div class="mountain" aria-hidden="true">▲</div></div><span class="stock mono">В НАЛИЧИИ</span></div></div><div class="case-content"><div class="case-type mono">КОНЦЕПТ / 02</div><h3>Магазин снаряжения</h3><p>Демо-сценарий: упростить выбор товара и оформление заказа на телефоне.</p><div class="tag-row"><span>React</span><span>Stripe</span></div><strong class="result">↗&nbsp; Концепт интерфейса</strong><a class="case-link" href="#contact">Обсудить похожую задачу <span>↗</span></a></div></article>
-          <article class="case-card"><div class="case-visual grid-surface"><div class="invoice-mock"><div class="mock-bar"><span class="traffic"><i></i><i></i><i></i></span><span class="mono">ОПЛАТЫ / СЧЕТА</span></div><div class="invoice-body"><strong>Счета</strong><small>За этот месяц</small><p><span>СЧ–204&nbsp; / &nbsp;Vela Studio</span><b>140 000 ₽</b></p><p><span>СЧ–205&nbsp; / &nbsp;Northwind</span><b>265 000 ₽</b></p><p><span>СЧ–206&nbsp; / &nbsp;Coastline</span><b>98 000 ₽</b></p></div></div></div><div class="case-content"><div class="case-type mono">КОНЦЕПТ / 03</div><h3>Учёт счетов</h3><p>Демо-сценарий: собрать счета и статусы оплат в одном рабочем пространстве.</p><div class="tag-row"><span>Node.js</span><span>React</span></div><strong class="result">↗&nbsp; Концепт интерфейса</strong><a class="case-link" href="#contact">Обсудить похожую задачу <span>↗</span></a></div></article>
+      <section class="section-pad" id="services">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">01&nbsp; / &nbsp;УСЛУГИ</p>
+              <h2>Что я могу для вас создать</h2>
+            </div>
+            <p class="section-intro">Подберу решение под вашу задачу.</p>
+          </div>
+          <div class="service-grid">
+            <article class="service-card">
+              <span class="service-icon">↗</span>
+              <p class="eyebrow">01 / УПРОЩЕНИЕ РУТИНЫ</p>
+              <h3>Автоматизировать рутину и сбор данных</h3>
+              <p>
+                делаю сервисы, которые сами собирают и обрабатывают информацию.
+                Один такой проект заменил ручную работу, которая раньше занимала
+                у команды заказчика несколько часов в неделю.
+              </p>
+            </article>
+            <article class="service-card">
+              <span class="service-icon">⌘</span>
+              <p class="eyebrow">02 / ЧАТ-БОТЫ</p>
+              <h3>Сделать чат-бота</h3>
+              <p>
+                например, бота, который напоминает о днях рождения. Я сама продумала, сделала и запустила его на сервере
+              </p>
+            </article>
+            <article class="service-card">
+              <span class="service-icon">◫</span>
+              <p class="eyebrow">03 / ВЕБ-ПРИЛОЖЕНИЕ</p>
+              <h3>Сделать веб-приложение с личным кабинетом или панелью управления</h3>
+              <p>
+                продумываю, как всё должно работать, и делаю удобный интерфейс для сотрудников или клиентов
+              </p>
+            </article>
+            <article class="service-card">
+              <span class="service-icon">⌁</span>
+              <p class="eyebrow">04 / ИНТЕРНЕТ-МАГАЗИН</p>
+              <h3>Сделать интернет-магазин</h3>
+              <p>
+                подключаю его к CRM, оформляю страницы и улучшаю старую часть магазина
+              </p>
+            </article>
+            <article class="service-card">
+              <span class="service-icon">⌁</span>
+              <p class="eyebrow">05 / ТРЕКЕР ЗАДАЧ</p>
+              <h3>Сделать трекер задач для руководителей</h3>
+              <p>
+                в нём есть роли и доступы, база знаний с вопросами и ответами, аналитика рабочего времени и переработок, бюджет проекта
+                с уведомлениями о превышении, экспорт задач. Этот проект я сделала частично сама, частично с помощью AI-помощника.
+              </p>
+            </article>
+          </div>
         </div>
-      </div></section>
+      </section>
 
-      <section class="process-section section-pad" id="process"><div class="container"><p class="eyebrow">03&nbsp; / &nbsp;ЭТАПЫ</p><h2>От первого звонка до запуска</h2><p class="process-lede">Вы всегда знаете, что происходит, что дальше и что нужно от вас.</p><div class="timeline">
-        <article><span class="step">01</span><span class="step-dot"></span><h3>Знакомство</h3><p>Уточняем цели, пользователей и главные ограничения.</p></article><article><span class="step">02</span><span class="step-dot"></span><h3>План и смета</h3><p>Составляю план работ, фиксирую стоимость и сроки.</p></article><article><span class="step">03</span><span class="step-dot"></span><h3>Дизайн и разработка</h3><p>Показываю прогресс и быстро собираю обратную связь.</p></article><article><span class="step">04</span><span class="step-dot"></span><h3>Проверка и доработка</h3><p>Проверяем детали, тестируем сценарии и вносим правки.</p></article><article><span class="step">05</span><span class="step-dot"></span><h3>Запуск и передача</h3><p>Публикую продукт и передаю доступы и инструкции.</p></article>
-      </div></div></section>
+      <section class="section-pad cases-section" id="cases">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Примеры задач и решений</h2>
+          </div>
+          <div class="case-grid">
+      
+            <article class="case-card">
+              <div class="case-visual grid-surface">
+                <div class="mock-window">
+                  <div class="mock-bar">
+                    <span class="traffic"><i></i><i></i><i></i></span><span class="mono">AVAL / МАГАЗИН</span>
+                  </div>
+                  <div class="mock-body">
+                    <strong>Apple</strong><small>Электроника и Trade-in</small>
+                    <div class="bars" aria-hidden="true">
+                      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="case-content">
+                <div class="case-type mono">ИНТЕРНЕТ-МАГАЗИН / 01</div>
+                <h3>Магазин электроники AVAL</h3>
+                <p>
+                  Работала в команде с опытным дизайнером и архитектором: собрала
+                  магазин на nopCommerce, подключила CRM, оформила страницы и
+                  доработала старый код.
+                </p>
+                <div class="tag-row">
+                  <span>nopCommerce</span><span>C#</span><span>JavaScript</span><span>HTML</span>
+                </div>
+                <strong class="result">↗&nbsp; Действующий магазин</strong><a class="case-link"
+                  href="https://aval-electronics.com/" target="_blank" rel="noopener">Открыть сайт <span>↗</span></a>
+                  <a class="case-link" href="#contact">Обсудить
+                    похожую задачу <span>↗</span></a>
+              </div>
+            </article>
+      
+            <article class="case-card">
+              <div class="case-visual grid-surface">
+                <div class="mock-window tf-carousel" data-carousel>
+                  <div class="mock-bar">
+                    <span class="traffic"><i></i><i></i><i></i></span>
+                    <span class="mono">TASKFLOW / ТРЕКЕР</span>
+                    <span class="tf-counter mono" data-counter>1 / 7</span>
+                  </div>
+            
+                  <div class="tf-viewport">
+                    <div class="tf-track" data-track>
+                      <img src="assets/обсуждение и история.png" alt="История назначений и событий по задачам" loading="lazy" data-zoom>
+                      <img src="assets/Отчет_по_задачам_с_переработками.png" alt="Таблица задач и экспорт аналитики в CSV/Excel" loading="lazy" data-zoom>
+                      <img src="assets/создание задачи.png" alt="Редактирование задачи, часы, бюджет и роли исполнителей" loading="lazy"
+                        data-zoom>
+                      <img src="assets/уведомление.png" alt="Уведомление о переработках по проекту" loading="lazy" data-zoom>
+                      <img src="assets/аналитика проекта клиент.png" alt="Аналитика: срочные и просроченные задачи, бюджет и время" loading="lazy"
+                        data-zoom>
+                      <img src="assets/аналитика проекта.png" alt="Аналитика переработок команды и стоимость переработок" loading="lazy"
+                        data-zoom>
+                    </div>
+            
+                    <button class="tf-btn tf-prev" type="button" aria-label="Предыдущий слайд" data-prev>‹</button>
+                    <button class="tf-btn tf-next" type="button" aria-label="Следующий слайд" data-next>›</button>
+                  </div>
+            
+                  <div class="tf-dots" data-dots aria-label="Навигация по слайдам"></div>
+                </div>
+              </div>
+            
+              <div class="case-content">
+                <div class="case-type mono">ПЕТ-ПРОЕКТ / 02</div>
+                <h3>TaskFlow — трекер задач</h3>
+                <p>
+                  Трекер для руководителей проектов: роли и доступы, база знаний,
+                  аналитика рабочего времени и переработок, бюджет с уведомлениями,
+                  экспорт задач в CSV.
+                </p>
+                <div class="tag-row">
+                  <span>Python</span><span>FastAPI</span><span>React</span><span>Alembic</span>
+                </div>
+                <strong class="result">↗&nbsp; Пет-проект</strong>
+                <a class="case-link" href="https://github.com/NicaZadirieva/TaskFlow" target="_blank" rel="noopener">Открыть сайт с описанием проекта (README)<span>↗</span></a>
+                <a class="case-link" href="#contact">Обсудить похожую задачу <span>↗</span></a>
+              </div>
+            </article>
+            
+            <!-- Один общий лайтбокс на страницу -->
+            <div class="tf-lightbox" data-lightbox hidden role="dialog" aria-modal="true" aria-label="Просмотр скриншота">
+              <div class="tf-lightbox__bar">
+                <span class="mono" data-lightbox-caption></span>
+                <span class="tf-lightbox__meta">
+                  <span class="mono" data-lightbox-counter>1 / 7</span>
+                  <button type="button" class="tf-lightbox__close" data-lightbox-close aria-label="Закрыть">✕</button>
+                </span>
+              </div>
+            
+              <button type="button" class="tf-lightbox__nav tf-lightbox__prev" data-lightbox-prev
+                aria-label="Предыдущее изображение">‹</button>
+              <div class="tf-lightbox__stage">
+                <img src="" alt="" data-lightbox-img>
+              </div>
+              <button type="button" class="tf-lightbox__nav tf-lightbox__next" data-lightbox-next
+                aria-label="Следующее изображение">›</button>
+            </div>
+      
+            <article class="case-card">
+              <div class="case-visual grid-surface">
+                <div class="invoice-mock">
+                  <div class="mock-bar">
+                    <span class="traffic"><i></i><i></i><i></i></span><span class="mono">БОТ / НАПОМИНАНИЯ</span>
+                  </div>
+                  <div class="invoice-body">
+                    <strong>Бот</strong><small>Напоминания о днях рождения</small>
+                    <p>
+                      <span>Спроектировала</span><b>✓</b>
+                    </p>
+                    <p>
+                      <span>Разработала</span><b>✓</b>
+                    </p>
+                    <p>
+                      <span>Задеплоила на VPS</span><b>✓</b>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="case-content">
+                <div class="case-type mono">ЧАТ-БОТ / 03</div>
+                <h3>Бот для напоминаний</h3>
+                <p>
+                  Спроектировала и разработала бота на Python + VK API: напоминает о
+                  днях рождения, разворачивается через docker-compose на VPS.
+                </p>
+                <div class="tag-row">
+                  <span>Python</span><span>VK API</span><span>Docker</span>
+                </div>
+                <strong class="result">↗&nbsp; Рабочий бот</strong><a class="case-link" href="#contact">Обсудить похожую
+                  задачу <span>↗</span></a>
+              </div>
+            </article>
+      
+            <article class="case-card">
+              <div class="case-visual grid-surface">
+                <div class="product-mock">
+                  <div class="mock-bar">
+                    <span class="traffic"><i></i><i></i><i></i></span><span class="mono">API / ДАННЫЕ</span>
+                  </div>
+                  <div class="product-body">
+                    <div>
+                      <strong>API + парсеры</strong>
+                      <p>Сбор и обработка данных</p>
+                      <span class="pill">NODE.JS</span>
+                    </div>
+                    <div class="mountain" aria-hidden="true">▲</div>
+                  </div>
+                </div>
+              </div>
+              <div class="case-content">
+                <div class="case-type mono">BACKEND / 04</div>
+                <h3>API и сбор данных</h3>
+                <p>
+                  Разработка API на Node.js для ClickHouse и парсеры для сбора данных.
+                  Автоматизировала ручной процесс, который занимал у команды заказчика
+                  несколько часов в неделю.
+                </p>
+                <div class="tag-row">
+                  <span>Node.js</span><span>ClickHouse</span>
+                </div>
+                <strong class="result">↗&nbsp; Автоматизация процесса</strong><a class="case-link" href="#contact">Обсудить
+                  похожую задачу <span>↗</span></a>
+              </div>
+            </article>
+      
+          
+      
+            <article class="case-card">
+              <div class="case-visual grid-surface">
+                <div class="invoice-mock">
+                  <div class="mock-bar">
+                    <span class="traffic"><i></i><i></i><i></i></span><span class="mono">ВЕБ / ПАНЕЛИ</span>
+                  </div>
+                  <div class="invoice-body">
+                    <strong>SPA</strong><small>Админ-панели</small>
+                    <p>
+                      <span>React + TypeScript</span><b>✓</b>
+                    </p>
+                    <p>
+                      <span>Ant Design</span><b>✓</b>
+                    </p>
+                    <p>
+                      <span>Java / Spring Boot</span><b>✓</b>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="case-content">
+                <div class="case-type mono">ВЕБ-ПРИЛОЖЕНИЕ / 06</div>
+                <h3>Веб-приложения и админ-панели</h3>
+                <p>
+                  SPA на React + TypeScript с админ-панелями на Ant Design,
+                  интеграция с backend на Java (Spring Boot), участие в проектировании
+                  UX и корректировке бизнес-логики.
+                </p>
+                <div class="tag-row">
+                  <span>React</span><span>TypeScript</span><span>Ant Design</span>
+                </div>
+                <strong class="result">↗&nbsp; Рабочие интерфейсы</strong><a class="case-link" href="#contact">Обсудить
+                  похожую задачу <span>↗</span></a>
+              </div>
+            </article>
+      
+            
+      
+          </div>
+        </div>
+      </section>
 
-      <section class="section-pad tech-section"><div class="container tech-inner"><div><p class="eyebrow">04&nbsp; / &nbsp;ТЕХНОЛОГИИ</p><h2>Инструменты<br />для вашей задачи.</h2><p class="section-intro">Современный и надёжный стек под особенности вашего продукта.</p></div><div class="tech-tags"><span>React</span><span>Next.js</span><span>TypeScript</span><span>Node.js</span><span>PostgreSQL</span><span>Prisma</span><span>Tailwind CSS</span><span>REST API</span><span>Stripe</span><span>Vercel</span><span>Git</span><span>Figma</span></div></div></section>
+      <section class="process-section section-pad" id="process">
+        <div class="container">
+          <p class="eyebrow">03&nbsp; / &nbsp;ЭТАПЫ</p>
+          <h2>От первого звонка до запуска</h2>
+          <p class="process-lede">
+            Вы всегда знаете, что происходит, что дальше и что нужно от вас.
+          </p>
+          <div class="timeline">
+            <article>
+              <span class="step">01</span><span class="step-dot"></span>
+              <h3>Знакомство</h3>
+              <p>Уточняем цели, пользователей и главные ограничения.</p>
+            </article>
+            <article>
+              <span class="step">02</span><span class="step-dot"></span>
+              <h3>План и смета</h3>
+              <p>Составляю план работ, фиксирую стоимость и сроки.</p>
+            </article>
+            <article>
+              <span class="step">03</span><span class="step-dot"></span>
+              <h3>Дизайн и разработка</h3>
+              <p>Показываю прогресс и быстро собираю обратную связь.</p>
+            </article>
+            <article>
+              <span class="step">04</span><span class="step-dot"></span>
+              <h3>Проверка и доработка</h3>
+              <p>Проверяем детали, тестируем сценарии и вносим правки.</p>
+            </article>
+            <article>
+              <span class="step">05</span><span class="step-dot"></span>
+              <h3>Запуск и передача</h3>
+              <p>Публикую продукт и передаю доступы и инструкции.</p>
+            </article>
+          </div>
+        </div>
+      </section>
 
-      <section class="section-pad about-section" id="about"><div class="container about-grid"><div class="about-art"><div class="about-terminal"><span class="mono">Задириева Вероника / РАЗРАБОТЧИК</span><pre aria-hidden="true">&lt;/&gt;
+      <section class="section-pad tech-section">
+        <div class="container tech-inner">
+          <div>
+            <p class="eyebrow">04&nbsp; / &nbsp;ТЕХНОЛОГИИ</p>
+            <h2>Инструменты<br />для вашей задачи.</h2>
+            <p class="section-intro">
+              Современный и надёжный стек под особенности вашего продукта.
+            </p>
+          </div>
+          <div class="tech-tags">
+            <span>React</span><span>Next.js</span><span>TypeScript</span
+            ><span>Node.js</span><span>PostgreSQL</span><span>Prisma</span
+            ><span>Tailwind CSS</span><span>REST API</span><span>Stripe</span
+            ><span>Vercel</span><span>Git</span><span>Figma</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad about-section" id="about">
+        <div class="container about-grid">
+          <div class="about-art">
+            <div class="about-terminal">
+              <span class="mono">Задириева Вероника / РАЗРАБОТЧИК</span>
+              <pre aria-hidden="true">
+&lt;/&gt;
 <i>0100101</i>
   1011010
-0101  011</pre><span class="terminal-cursor"></span></div></div><div class="about-copy"><p class="eyebrow">06&nbsp; / &nbsp;ОБО МНЕ</p><h2>Привет, я Задириева Вероника.</h2><p>Я независимый разработчик. Помогаю основателям и небольшим командам превращать идеи в полезные цифровые продукты.</p><p>Ценю ясное общение, внимание к деталям и программы, которые упрощают работу. На каждом этапе вы общаетесь напрямую со мной — от первого разговора до запуска.</p><p>В свободное время изучаю новые технологии и идеи, которые помогут сделать следующий проект ещё лучше.</p><a class="text-link" href="#contact">Как мы будем работать <span>↗</span></a></div></div></section>
+0101  011</pre
+              >
+              <span class="terminal-cursor"></span>
+            </div>
+          </div>
+          <div class="about-copy">
+            <p class="eyebrow">06&nbsp; / &nbsp;ОБО МНЕ</p>
+            <h2>Привет, я Задириева Вероника.</h2>
+            <p>
+              Я независимый разработчик. Помогаю основателям и небольшим
+              командам превращать идеи в полезные цифровые продукты.
+            </p>
+            <p>
+              Ценю ясное общение, внимание к деталям и программы, которые
+              упрощают работу. На каждом этапе вы общаетесь напрямую со мной —
+              от первого разговора до запуска.
+            </p>
+            <p>
+              В свободное время изучаю новые технологии и идеи, которые помогут
+              сделать следующий проект ещё лучше.
+            </p>
+            <a class="text-link" href="#contact"
+              >Как мы будем работать <span>↗</span></a
+            >
+          </div>
+        </div>
+      </section>
 
-      <section class="section-pad faq-section" id="faq"><div class="container faq-grid"><div><p class="eyebrow">07&nbsp; / &nbsp;ВОПРОСЫ</p><h2>Перед началом</h2><p class="section-intro">Коротко о главном.</p></div><div class="faq-list">
-        <details open><summary>Сколько стоит проект?<span></span></summary><p>Стоимость зависит от задачи. После короткого разговора я пришлю состав работ и фиксированную смету. До согласования сметы никаких работ не начинаю.</p></details>
-        <details><summary>Сколько времени займёт работа?<span></span></summary><p>Сайт обычно занимает 2–4 недели, приложение или MVP — от 3 до 8 недель. Точные сроки зафиксируем в плане проекта.</p></details>
-        <details><summary>Как будет устроена работа?<span></span></summary><p>Сначала созвонимся и согласуем этапы. Затем я буду регулярно показывать результат и собирать ваши комментарии — без неожиданных сюрпризов.</p></details>
-        <details><summary>Подписываете NDA?<span></span></summary><p>Да. Готов подписать соглашение о конфиденциальности. Для каждого проекта также заключаем договор с описанием работ, сроков и оплаты.</p></details>
-        <details><summary>Что будет после запуска?<span></span></summary><p>Передам доступы и инструкции. При необходимости отдельно договоримся о поддержке или следующем этапе развития продукта.</p></details>
-      </div></div></section>
+      <section class="section-pad faq-section" id="faq">
+        <div class="container faq-grid">
+          <div>
+            <p class="eyebrow">07&nbsp; / &nbsp;ВОПРОСЫ</p>
+            <h2>Перед началом</h2>
+            <p class="section-intro">Коротко о главном.</p>
+          </div>
+          <div class="faq-list">
+            <details open>
+              <summary>Сколько стоит проект?<span></span></summary>
+              <p>
+                Стоимость зависит от задачи. После короткого разговора я пришлю
+                состав работ и фиксированную смету. До согласования сметы
+                никаких работ не начинаю.
+              </p>
+            </details>
+            <details>
+              <summary>Сколько времени займёт работа?<span></span></summary>
+              <p>
+                Сайт обычно занимает 2–4 недели, приложение или MVP — от 3 до 8
+                недель. Точные сроки зафиксируем в плане проекта.
+              </p>
+            </details>
+            <details>
+              <summary>Как будет устроена работа?<span></span></summary>
+              <p>
+                Сначала созвонимся и согласуем этапы. Затем я буду регулярно
+                показывать результат и собирать ваши комментарии — без
+                неожиданных сюрпризов.
+              </p>
+            </details>
+            <details>
+              <summary>Подписываете NDA?<span></span></summary>
+              <p>
+                Да. Готов подписать соглашение о конфиденциальности. Для каждого
+                проекта также заключаем договор с описанием работ, сроков и
+                оплаты.
+              </p>
+            </details>
+            <details>
+              <summary>Что будет после запуска?<span></span></summary>
+              <p>
+                Передам доступы и инструкции. При необходимости отдельно
+                договоримся о поддержке или следующем этапе развития продукта.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
 
-      <section class="contact-section section-pad" id="contact"><div class="container contact-grid"><div class="contact-copy"><p class="eyebrow">08&nbsp; / &nbsp;ВАШ ПРОЕКТ</p><h2>Что вы хотите<br />создать?</h2><p>Расскажите о своей задаче. В течение двух рабочих дней отвечу и предложу, с чего начать.</p><div class="contact-shortcuts"><a href="mailto:no.demchenko@yandex.ru">Написать на почту <span>↗</span></a></div></div><form class="inquiry-form" id="inquiry-form"><div class="form-heading"><strong>Расскажите о проекте</strong><span class="form-live"><i></i> Отвечаю за 2 дня</span></div><label>Как к вам обращаться<input name="name" autocomplete="name" placeholder="Ваше имя" required /></label><label>Рабочая почта<input type="email" name="email" autocomplete="email" placeholder="you@company.com" required /></label><label>Что нужно сделать?<select name="service" required><option value="" disabled selected>Выберите услугу</option><option>Сайт</option><option>Веб-приложение</option><option>MVP продукта</option><option>Интеграции</option><option>Другая задача</option></select></label><label>Коротко о задаче<textarea name="message" rows="3" placeholder="Цель, проблема или текущий этап проекта…" required></textarea></label><div class="form-bottom"><label class="consent"><input type="checkbox" required /><span>Согласен(на) получить ответ по проекту.</span></label><button class="button" type="submit">Отправить заявку <span>↗</span></button></div><p class="form-feedback" aria-live="polite"></p></form></div></section>
+      <section class="contact-section section-pad" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-copy">
+            <p class="eyebrow">08&nbsp; / &nbsp;ВАШ ПРОЕКТ</p>
+            <h2>Что вы хотите<br />создать?</h2>
+            <p>
+              Расскажите о своей задаче. В течение двух рабочих дней отвечу и
+              предложу, с чего начать.
+            </p>
+            <div class="contact-shortcuts">
+              <a href="mailto:no.demchenko@yandex.ru"
+                >Написать на почту <span>↗</span></a
+              >
+            </div>
+          </div>
+          <form class="inquiry-form" id="inquiry-form">
+            <div class="form-heading">
+              <strong>Расскажите о проекте</strong
+              ><span class="form-live"><i></i> Отвечаю за 2 дня</span>
+            </div>
+            <label
+              >Как к вам обращаться<input
+                name="name"
+                autocomplete="name"
+                placeholder="Ваше имя"
+                required /></label
+            ><label
+              >Рабочая почта<input
+                type="email"
+                name="email"
+                autocomplete="email"
+                placeholder="you@company.com"
+                required /></label
+            ><label
+              >Что нужно сделать?<select name="service" required>
+                <option value="" disabled selected>Выберите услугу</option>
+                <option>Сайт</option>
+                <option>Веб-приложение</option>
+                <option>MVP продукта</option>
+                <option>Интеграции</option>
+                <option>Другая задача</option>
+              </select></label
+            ><label
+              >Коротко о задаче<textarea
+                name="message"
+                rows="3"
+                placeholder="Цель, проблема или текущий этап проекта…"
+                required
+              ></textarea>
+            </label>
+            <div class="form-bottom">
+              <label class="consent"
+                ><input type="checkbox" required /><span
+                  >Согласен(на) получить ответ по проекту.</span
+                ></label
+              ><button class="button" type="submit">
+                Отправить заявку <span>↗</span>
+              </button>
+            </div>
+            <p class="form-feedback" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
     </main>
-    <footer class="site-footer"><div class="container footer-main"><a class="brand footer-brand" href="#top"><span class="brand-mark">//</span><span>Задириева Вероника</span></a><p>Независимый разработчик цифровых продуктов.</p><nav aria-label="Навигация в подвале"><a href="mailto:no.demchenko@yandex.ru">Почта</a></nav></div><div class="container footer-bottom"><span>© <span id="year">2025</span> Задириева Вероника</span><a href="#faq">Вопросы о работе</a><span>Сделано с заботой <b>↗</b></span></div></footer>
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a class="brand footer-brand" href="#top"
+          ><span class="brand-mark">//</span><span>Задириева Вероника</span></a
+        >
+        <p>Независимый разработчик цифровых продуктов.</p>
+        <nav aria-label="Навигация в подвале">
+          <a href="mailto:no.demchenko@yandex.ru">Почта</a>
+        </nav>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span id="year">2025</span> Задириева Вероника</span
+        ><a href="#faq">Вопросы о работе</a
+        ><span>Сделано с заботой <b>↗</b></span>
+      </div>
+    </footer>
   </body>
 </html>
