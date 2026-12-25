@@ -25,18 +25,4 @@ document.querySelectorAll('.faq-list details').forEach((item) => {
   });
 });
 
-const form = document.querySelector('#inquiry-form');
-form?.addEventListener('submit', (event) => {
-  event.preventDefault();
-  if (!form.reportValidity()) return;
-  const data = new FormData(form);
-  const subject = encodeURIComponent(`Заявка на проект от ${data.get('name')}`);
-  const body = encodeURIComponent(
-    `Имя: ${data.get('name')}\nПочта: ${data.get('email')}\nУслуга: ${data.get('service')}\n\n${data.get('message')}`,
-  );
-  const feedback = form.querySelector('.form-feedback');
-  feedback.textContent = 'Откроется почтовое приложение с заполненной заявкой.';
-  window.location.href = `mailto:hello@alexmorgan.dev?subject=${subject}&body=${body}`;
-});
-
 document.querySelector('#year').textContent = String(new Date().getFullYear());
